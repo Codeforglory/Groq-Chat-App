@@ -24,7 +24,7 @@ PERSIST_DIRECTORY = "./chroma_db"
 embeddings = HuggingFaceEmbeddings(model_name='BAAI/bge-m3')
 
 #vectordb = Chroma(persist_directory=PERSIST_DIRECTORY, embedding_function=embeddings)
-
+test = ""
 
 if "messages" not in st.session_state:
     st.session_state.messages = [{"role": "system", "content": "You are a helpful assistant.Be specific and concise in answers and provide response within 100 words.Avoid answering questions that are not safe to answer and are highly controversial."}]
